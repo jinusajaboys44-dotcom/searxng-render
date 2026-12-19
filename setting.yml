@@ -1,7 +1,10 @@
 use_default_settings: true
 
+general:
+  instance_name: "Boyss"
+
 server:
-  secret_key: "rahasia_woylah_awokawokawok_98765"
+  secret_key: "searxng_boyss_woylah_cikk_1223345"
   limiter: false
   image_proxy: true
 
